@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Celestial - Portfolio</title>
+  <meta name="description" content="Clean portfolio showcasing furry art and commissions." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  </head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <a class="brand" href="#">Celestial</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="commissions.html">Commissions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Furry illustrations (Protogens Only :3)</h1>
+        <p class="lead">Clean protogens for commissions</p>
+        <p><a class="cta" href="commissions.html">Commission me</a></p>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery" aria-label="Artwork gallery">
+      <h2>Gallery</h2>
+      <div class="grid">
+        <a class="card" href="#" data-src="assets/placeholder.svg">
+          <figure>
+            <img src="assets/placeholder.svg" alt="Placeholder artwork 1">
+            <figcaption>
+              <div class="title">placeholder :3</div>
+              <div class="meta"><span class="tag">Study</span><span class="price">From $20</span></div>
+            </figcaption>
+          </figure>
+        </a>
+        <a class="card" href="#" data-src="assets/placeholder.svg">
+          <figure>
+            <img src="assets/placeholder.svg" alt="Placeholder artwork 2">
+            <figcaption>
+              <div class="title">placeholder :3</div>
+              <div class="meta"><span class="tag">Commission</span><span class="price">From $45</span></div>
+            </figcaption>
+          </figure>
+        </a>
+        <a class="card" href="#" data-src="assets/placeholder.svg">
+          <figure>
+            <img src="assets/placeholder.svg" alt="Placeholder artwork 3">
+            <figcaption>
+              <div class="title">placeholder :3</div>
+              <div class="meta"><span class="tag">Portrait</span><span class="price">From $30</span></div>
+            </figcaption>
+          </figure>
+        </a>
+        <a class="card" href="#" data-src="assets/placeholder.svg">
+          <figure>
+            <img src="assets/placeholder.svg" alt="Placeholder artwork 4">
+            <figcaption>
+              <div class="title">placeholder :3</div>
+              <div class="meta"><span class="tag">Sheet</span><span class="price">From $80</span></div>
+            </figcaption>
+          </figure>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <p>Hi, I'm a celestial, a protogen furry artist who loves to draw without any experience. I work digitally and accept commissions.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:celestial.furry.off@gmail.com">celestial.furry.off@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Celestial - All rights reserved</div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">×</button>
+    <img class="lb-image" src="" alt="Enlarged artwork" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
